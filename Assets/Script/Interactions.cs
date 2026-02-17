@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Interactions : MonoBehaviour
@@ -12,5 +14,10 @@ public class Interactions : MonoBehaviour
     void Update()
     {
         
+    }
+
+    public void selected()
+    {
+        Debug.Log("object selected");
     }
 }
